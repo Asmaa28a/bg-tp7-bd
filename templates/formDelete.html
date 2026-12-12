@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Supprimer</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body>
+        <div class="conteneur">
+            <!-- Le formulaire envoie l'id a /deletePerson avec POST -->
+            <form action="/deletePerson" method="POST">
+
+                <p>id: <input type="text" name="valId" id="form_id"></p>
+                <input class="btn supprimer" type="submit" value="Supprimer">
+
+                <!-- Annuler : retour a l'accueil -->
+                <a class="btn annuler" href="/">Annuler</a>
+                
+            </form>
+        </div>
+    </body>
+</html>

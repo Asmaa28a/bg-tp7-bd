@@ -1,0 +1,81 @@
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+
+.conteneur {
+    width: 830px;
+    margin: 40px auto;
+    border: 1px solid #ddd;
+    padding-top: 50px;
+}
+
+/* Tableau des personnes */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Entete bleue */
+th {
+    background-color: #007bbb;
+    color: white;
+    padding: 12px;
+}
+
+/* Cellules */
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.pied {
+    background-color: #eee;
+    padding: 10px;
+    overflow: hidden;
+}
+
+.droite {
+    float: right;
+}
+
+
+.boutons {
+    text-align: right;
+    padding: 15px 0;
+}
+
+.btn {
+    color: white;
+    font-weight: bold;
+    padding: 6px 8px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Couleur de chaque bouton */
+.console   { background-color: #b8860b; }
+.supprimer { background-color: red; }
+.modifier  { background-color: black; }
+.ajouter   { background-color: #00b300; }
+.annuler   { background-color: gray; }
+
+/* Formulaires */
+form {
+    padding: 0 20px 20px 20px;
+}
+
+/* Texte JSON */
+pre {
+    background-color: #eee;
+    padding: 10px;
+    margin: 0 20px 20px 20px;
+}
+
+h2 {
+    margin: 0 20px;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Gestion Persons</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body>
+        <div class="conteneur">
+            <table>
+                <!-- Entete du tableau -->
+                <tr>
+                    <th>N°</th>
+                    <th>Nom</th>
+                    <th>Prénom</th>
+                    <th>Points</th>
+                </tr>
+                <!-- Une ligne <tr> pour chaque personne dans le slide 104 -->
+                {% for d in data %}
+                <tr>
+                    <td>{{d[0]}}</td>
+                    <td>{{d[1]}}</td>
+                    <td>{{d[2]}}</td>
+                    <td>{{d[3]}}</td>
+                </tr>
+                {% endfor %}
+            </table>
+
+            <!-- Pied du tableau : nombre de lignes et total des points -->
+            <div class="pied">
+                <span>{{ data|length }} ligne(s)</span>
+                <span class="droite">Total point(s)= {{ total }}</span>
+            </div>
+
+            <div class="boutons">
+                <a class="btn console" href="/dataJson">Console Tableau</a>
+                <a class="btn supprimer" href="/formDelete">Supprimer</a>
+                <a class="btn modifier" href="/formUpdate">Modifier</a>
+                <a class="btn ajouter" href="/formAdd">Ajouter</a>
+            </div>
+        </div>
+    </body>
+</html>

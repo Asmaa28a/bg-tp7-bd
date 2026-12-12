@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Ajouter</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body>
+        <div class="conteneur">
+            <!-- Le formulaire envoie les donnees a /addPerson avec POST -->
+            <form action="/addPerson" method="POST">
+                <p>Nom: <input type="text" name="valNom" id="form_nom"></p>
+
+                <p>Prénom: <input type="text" name="valPrenom" id="form_prenom"></p>
+
+                <p>Points: <input type="text" name="valPoints" id="form_points"></p>
+
+                <input class="btn ajouter" type="submit" value="Ajouter">
+
+                <!-- Annuler : retour a l'accueil -->
+                <a class="btn annuler" href="/">Annuler</a>
+                
+            </form>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,69 @@
+-- Lancement du client Exo 3
+--   mysql --user root      (mot de passe : 5734a)
+
+
+-- Exo 4 : Creation de la base de donnees 
+CREATE DATABASE db_persons;
+
+-- Exo 5 : Consultation de la liste des BD 
+SHOW DATABASES;
+
+-- Exo 6 : Creation de la table person 
+-- On selectionne d'abord la base de donnees
+
+USE db_persons;
+CREATE TABLE person (id INT PRIMARY KEY,
+                     nom VARCHAR(20),
+                     prenom VARCHAR(20),
+                     points FLOAT);
+
+-- Exo 7 : Consultation des tables 
+
+USE db_persons;
+SHOW TABLES;
+---------------------------------------------------------------------------------------------
+-- Afficher les tables d'une autre BD (world)
+USE world;
+SHOW TABLES;
+
+-- Exo 8 : Lire le contenu d'une table 
+USE world;
+-- Toutes les lignes et colonnes
+SELECT * FROM city;
+-- Seulement les 5 premieres lignes
+SELECT * FROM city LIMIT 5;
+-- Seulement la colonne name
+SELECT name FROM city LIMIT 5;
+
+--lexo 8 jai pas fait car jai pas de donner ms nrmlm on fait les instruction comme ca 
+------------------------------------------------------------------------------------------
+-- Exo 9 : Afficher la structure d'une table 
+USE db_persons;
+DESCRIBE person;
+
+
+-- Exo 10 : CRUD sur une table 
+
+USE db_persons;
+
+INSERT INTO person VALUES(1, "JOHN", "DOE", 15);
+INSERT INTO person VALUES(2, "BOB", "CARLTON", 9);
+
+-- Selection de toutes colonnes 
+
+SELECT * FROM person;
+
+SELECT NOM, PRENOM FROM person;
+
+-- Suppression de la ligne qui a id=2
+
+DELETE FROM person WHERE id = 2;
+SELECT * FROM person;
+
+--Modification de la colonne points pour la ligne qui a id=1 
+
+UPDATE person SET points=18 WHERE id=1;
+SELECT * FROM person;
+
+-- Exo 11 : Client SQL graphique 
+
